@@ -41,7 +41,7 @@ thiserror = "2"
 anyhow = "1"
 
 # Terminal output
-comfy-table = "7"
+comfy-table = "8"
 indicatif = { version = "0.18", features = ["rayon"] }
 console = "0.16"
 colored = "3"
@@ -51,7 +51,7 @@ crossterm = "0.29"
 
 # File operations
 sha2 = "0.11"
-dirs = "6"
+dirs = "7"
 glob = "0.3"
 walkdir = "2"
 
