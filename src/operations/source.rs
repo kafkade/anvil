@@ -487,7 +487,7 @@ struct SourceStatusEntry {
 /// Print the source list as a formatted table
 fn print_source_table(entries: &[SourceListEntry], use_color: bool) {
     let mut table = Table::new();
-    table.load_preset(UTF8_FULL);
+    table.load_style(UTF8_FULL);
     table.set_content_arrangement(ContentArrangement::Dynamic);
 
     let headers = if use_color {
@@ -543,7 +543,7 @@ fn print_source_table(entries: &[SourceListEntry], use_color: bool) {
 /// Print the source status as a formatted table
 fn print_status_table(entries: &[SourceStatusEntry], use_color: bool) {
     let mut table = Table::new();
-    table.load_preset(UTF8_FULL);
+    table.load_style(UTF8_FULL);
     table.set_content_arrangement(ContentArrangement::Dynamic);
 
     let headers = if use_color {
