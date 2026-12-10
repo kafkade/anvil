@@ -100,7 +100,7 @@ fn list_config(output: OutputFormat, use_color: bool) -> Result<()> {
 /// Print configuration as a formatted table
 fn print_config_table(items: &[(String, String)], use_color: bool) {
     let mut table = Table::new();
-    table.load_preset(UTF8_FULL);
+    table.load_style(UTF8_FULL);
     table.set_content_arrangement(ContentArrangement::Dynamic);
 
     let headers = if use_color {

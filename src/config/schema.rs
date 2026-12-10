@@ -948,12 +948,7 @@ fn is_valid_msstore_id(id: &str) -> bool {
     }
 
     // Typical MS Store IDs are 12 characters, but allow some flexibility (8-14 chars)
-    let len = id.len();
-    if !(8..=14).contains(&len) {
-        return false;
-    }
-
-    true
+    (8..=14).contains(&id.len())
 }
 
 fn is_valid_winget_id(id: &str) -> bool {

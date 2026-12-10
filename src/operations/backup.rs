@@ -328,7 +328,7 @@ fn list_backups(
 /// Print backups as a formatted table
 fn print_backup_table(backups: &[BackupEntry], long: bool, use_color: bool) {
     let mut table = Table::new();
-    table.load_preset(UTF8_FULL_CONDENSED);
+    table.load_style(UTF8_FULL_CONDENSED);
     table.set_content_arrangement(ContentArrangement::Dynamic);
 
     if long {

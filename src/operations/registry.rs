@@ -240,7 +240,7 @@ fn add_from_registry(
 /// Print registry entries as a formatted table
 fn print_registry_table(entries: &[RegistryEntry], use_color: bool) {
     let mut table = Table::new();
-    table.load_preset(UTF8_FULL);
+    table.load_style(UTF8_FULL);
     table.set_content_arrangement(ContentArrangement::Dynamic);
 
     let headers = if use_color {
